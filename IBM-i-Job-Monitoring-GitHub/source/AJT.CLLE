@@ -1,0 +1,9 @@
+PGM
+FST_LINE:   SNDPGMMSG  MSG('Program started!!!!!!')
+DLYJOB     DLY(60) /* DELAY JOB BY 1 MINUTE */
+SND_LINE:   SNDPGMMSG  MSG('Program on step2')
+DLYJOB     DLY(60) /* DELAY JOB BY 1 MINUTE */
+LST_LINE:   SNDPGMMSG  MSG('Last Line reached!!!')
+DLYJOB     DLY(60) /* DELAY JOB BY 1 MINUTE */
+COMPLETION: SNDPGMMSG  MSG('Job has completed!!!')
+ENDPGM
